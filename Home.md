@@ -1,4 +1,3 @@
-![Discord Logo](attachments/Discord-Logo-White.png#gh-dark-mode-only)
 <picture>
   <!-- Source for dark mode -->
   <source media="(prefers-color-scheme: dark)" srcset="attachments/Discord-Logo-White.png">
