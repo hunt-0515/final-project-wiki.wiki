@@ -1,4 +1,5 @@
-![Discord Logo](attachments/Discord-Logo-White.png)
+![Dark Mode Logo](attachments/Discord-Logo-White.png#gh-dark-mode-only)
+![Light Mode Logo](attachments/Discord-Logo-Black.png#gh-light-mode-only)
 
 Welcome to the final-project-wiki wiki!
 
