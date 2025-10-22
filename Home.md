@@ -1,8 +1,8 @@
 <picture>
   <!-- Source for dark mode -->
-  <source media="(prefers-color-scheme: dark)" srcset="/attachments/Discord-Logo-White.png">
+  <source media="(prefers-color-scheme: dark)" srcset="attachments/Discord-Logo-White.png">
   <!-- Fallback image for light mode and other clients -->
-  <img alt="Discord Logo" src="/attachments/Discord-Logo-Black.png">
+  <img alt="Discord Logo" src="attachments/Discord-Logo-Black.png">
 </picture>
 
 Welcome to the final-project-wiki wiki!
