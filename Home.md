@@ -1,4 +1,4 @@
-!\[Discord Logo](attachments/Discord-Logo-White.png)
+![Discord Logo](attachments/Discord-Logo-White.png)
 
 Welcome to the final-project-wiki wiki!
 
