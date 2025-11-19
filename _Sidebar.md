@@ -4,7 +4,7 @@
   - Scope
 - Project schedule
 
-# Information Development and Content Management Project
+# Information Development Project
 - Overview
   - Vision and goals
   - Scope
