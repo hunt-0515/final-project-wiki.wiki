@@ -1,10 +1,10 @@
-**Product Development Project**  
+# Product Development Project
 - Overview
   - Vision and goals
   - Scope
 - Project schedule
 
-**Information Development and Content Management Project**
+# Information Development and Content Management Project
 - Overview
   - Vision and goals
   - Scope
