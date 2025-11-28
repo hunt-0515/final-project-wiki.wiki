@@ -1,7 +1,7 @@
 # Product Development Project
 <!-- Named `Dev_Page` -->
 - [Overview](Dev_Overview.md)
-  - [Vision and goals](Dev_Overview.md#vision)
+  - [Vision and goals](Dev_Overview.md#vision-and-goals)
   - [Scope](Dev_Overview.md#scope)
 - [Project schedule](https://github.com/users/hunt-0515/projects/5/views/3)
 
