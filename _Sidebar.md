@@ -1,8 +1,8 @@
 # Product Development Project
 <!-- Named `Dev_Page` -->
 - [Overview](Dev_Overview.md)
-  - [Vision and goals](Dev_VS.md#vision)
-  - [Scope](Dev_VS.md#scope)
+  - [Vision and goals](Dev_Overview.md#vision)
+  - [Scope](Dev_Overview.md#scope)
 - [Project schedule](https://github.com/users/hunt-0515/projects/5/views/3)
 
 # Content Management Project
