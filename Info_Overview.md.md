@@ -23,4 +23,4 @@ The information development team’s scope of project includes the creation and 
 
 |Web Announcements|In-App User Documentation|Social Media Content (Marketing)|Embedded Help Files|Marketing Brochures|E-Learning Content|
 |-----------------|-------------------------|--------------------------------|-------------------|-------------------|------------------|
-
+|Feature Description - Short|&nbsp;|Feature Description - Short|Feature Description - Short|Feature Description - Short|&nbsp;|
