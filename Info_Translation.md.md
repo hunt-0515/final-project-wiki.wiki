@@ -9,9 +9,9 @@ The target audience for Translation and Localization are a mixed audience of con
 ## Objectives:
 
 - To ensure the content is effectively communicated in specific countries (localized and translated for areas/dialects)
- - Japan
- - India - multiple dialect options 
- - China - multiple dialect options
+   - Japan
+   - India - multiple dialect options 
+   - China - multiple dialect options
 - To highlight Key Performance Indicators (KPIs) in specific areas for future translation and localization. 
 - To adapt content to specific areas for most effective communication.
 
