@@ -11,7 +11,6 @@
   - Vision and goals
   - Scope
   - Audience analysis
-  - Project assumptions
 - [Content map and reuse strategy](Info_Map.md)
 - [Project schedule](https://github.com/users/hunt-0515/projects/5/views/1)
 - [Communication plan](Info_Communication.md)
