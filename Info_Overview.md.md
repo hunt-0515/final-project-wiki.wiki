@@ -14,3 +14,13 @@ The information development team’s scope of project includes the creation and 
 |Audience|Analysis|
 |--------|--------|
 |New Users| This audience could be new to using Discord or have only used it minimally. They will be drawn to using the application because of the new features, specifically the accessibility feature that provides real-time closed captioning and call transcription for voice channels.|
+|Current/Advanced Users| This audience has used Discord regularly and is very familiar with its current functions. They will be anticipating the new features and bug fixes that they might have been asking for. |
+|Global Users (China,India,Japan)| This audience will require the content to be updated and translated to their local cultural customs and language.|
+
+---
+
+# Content Map
+
+|Web Announcements|In-App User Documentation|Social Media Content (Marketing)|Embedded Help Files|Marketing Brochures|E-Learning Content|
+|-----------------|-------------------------|--------------------------------|-------------------|-------------------|------------------|
+
