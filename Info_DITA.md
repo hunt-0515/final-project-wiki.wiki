@@ -4,12 +4,13 @@ DITA tools are used to author content that will be reused according to the conte
 
 The team will be adopting Oxygen XML Editor as our primary DITA authoring tool. Oxygen XML provides a standards-compliant environment for DITA authoring and supports efficient management of content components across distributed teams which is essential. It offers a high level of support for advanced content reuse and multi-channel publishing as well as collaboration features, integration with version control systems, and all DITA features. 
 
----
 
-## Workflow and Process Map
-
----
+# Workflow and Process Map
 
 ## Implementation
 
 Implementing the unified content strategy with DITA in Oxygen XML will require changes to our team’s workflow. Rather than authoring documents as single information products, writers will work as contributors to a pool of content. Senior writers can perform a content audit of current documentation while the DITA map is being developed. The DITA map will include standards for naming conventions and required topics and flags.
+
+# Information Product Pipeline
+
+![DITA workflow pipeline diagram](/attachments/DITA_pipe.png)
