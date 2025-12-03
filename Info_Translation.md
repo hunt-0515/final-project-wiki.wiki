@@ -1,6 +1,6 @@
 # Translation and Localization
 
-Localization and Translation service: [The Word Point](www.thewordpoint.ca)
+Localization and Translation service: [The Word Point](http://www.thewordpoint.ca)
 
 Contingency service if we experience delays: [Lexis Communications](http://www.lexiscomm.net/)
 
