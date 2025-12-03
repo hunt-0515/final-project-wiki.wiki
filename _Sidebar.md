@@ -18,3 +18,4 @@
 - [Translation and localization](Info_Translation)
 - [Roles and responsibilities](Info_Roles)
 - [Risks and mitigation plan](Info_Risks)
+- [Conclusion](Info_Conclusion)
