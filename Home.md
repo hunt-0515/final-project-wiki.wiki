@@ -1,4 +1,7 @@
-![Discord Logo](attachments/Discord-Logo-White.png)
+<picture>
+  <source srcset="attachments/Discord-Logo-White.png" media="(prefers-color-scheme: dark)">
+  <img src="attachments/Discord-Logo-Black.png">
+</picture>
 
 Welcome to the final-project-wiki wiki!
 
