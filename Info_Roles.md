@@ -9,3 +9,5 @@
 |Engineering Team|Share feature specifications, early builds, and sprint demos with the documentation team. Confirm the accuracy of technical explanations, incorporate documentation requirements into acceptance criteria, and support verification of embedded help and UI-consistent content.|
 |Localization and Translating Vendors|Translate and localize approved English content for Japan, India, and China. Perform cultural adaptation and linguistic QA, deliver translated materials on schedule, and collaborate with the documentation team to resolve terminology questions and ensure quality localized outputs.|
 
+View tasks assigned to each squad on the [project page](https://github.com/users/hunt-0515/projects/5/views/2).
+
