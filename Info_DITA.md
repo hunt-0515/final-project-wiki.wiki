@@ -13,4 +13,4 @@ Implementing the unified content strategy with DITA in Oxygen XML will require c
 
 # Information Product Pipeline
 
-![DITA workflow diagram](/attachments/DITA_pipe.png)
+![DITA workflow pipeline diagram](/attachments/DITA.png)
