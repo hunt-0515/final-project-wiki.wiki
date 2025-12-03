@@ -22,3 +22,5 @@ User is invisibly muted when they launch a game. They cannot unmute themselves a
 
 ### More Frequent Member Updates
 Participants are still shown as being in an audio channel after a user has been inactive for a period of time.
+
+---
