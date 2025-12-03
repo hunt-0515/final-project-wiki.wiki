@@ -12,4 +12,4 @@ The team will be adopting Oxygen XML Editor as our primary DITA authoring tool. 
 Implementing the unified content strategy with DITA in Oxygen XML will require changes to our team’s workflow. Rather than authoring documents as single information products, writers will work as contributors to a pool of content. Senior writers can perform a content audit of current documentation while the DITA map is being developed. The DITA map will include standards for naming conventions and required topics and flags.
 
 # Information Product Pipeline
-![DITA Process](./attachments/DITA_process.png)
+![DITA Process](./attachments/DITA_process.svg)
