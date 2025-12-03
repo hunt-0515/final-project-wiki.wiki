@@ -3,7 +3,7 @@ This project plan will outline the approach and process to successfully develop 
 
 ## New Functions
 
-### Live Call Captioning: 
+### Live Call Captioning
 Added accessibility feature that provides real-time closed captioning and call transcription for voice channels.
 
 ### Server Previewing
