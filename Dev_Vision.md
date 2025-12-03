@@ -11,3 +11,5 @@ The project development plan comprises the design and development of the updates
 - Dev team will remain in constant communication for testing times.
 - Editors will have enough time to meet deliverables and get approval from stakeholders.
 - Translation and Localization Service deliverables met.
+
+---
