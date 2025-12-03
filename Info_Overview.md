@@ -1,11 +1,15 @@
 # Vision and Goals 
 
-The vision of the information development team is to develop and deliver clear and consistent support content across multiple channels to enable a seamless user experience for all global users. As such, the content must be user-friendly and understandable so that the users can use the new functions and fixes with ease. The goals are to develop and deliver the content within the eight-month timeframe, as well as being efficient in maximizing content reuse, using unified content, successful localization, and successful collaboration with all teams. 
+The vision of the information development team is to develop and deliver clear and consistent support content across multiple channels to enable a seamless user experience for all global users. As such, the content must be user-friendly and understandable so that the users can use the new functions and fixes with ease. 
+
+The goals are to develop and deliver the content within the eight-month timeframe, as well as being efficient in maximizing content reuse, using unified content, successful localization, and successful collaboration with all teams. 
 
 
 # Scope
 
-The information development team’s scope of project includes the creation and development of several user support content. This includes user documentation (downloaded from the web in PDF format), web content for the company web page, e-learning content, marketing brochures, and embedded help files. All this content will also need to be translated and localized using outside service providers to support users in China, India, and Japan. Out of scope of the project includes video tutorials, and translation for additional languages beyond those in China, India, and Japan.
+The information development team’s scope of project includes the creation and development of several user support content. This includes user documentation (downloaded from the web in PDF format), web content for the company web page, e-learning content, marketing brochures, and embedded help files. 
+
+All of this content will also need to be translated and localized using outside service providers to support users in China, India, and Japan. Out of scope of the project includes video tutorials, and translation for additional languages beyond those in China, India, and Japan.
 
 ---
 
