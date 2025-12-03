@@ -7,8 +7,6 @@
 |Bug Fix - Short|How-To: Enable and Use Features|Use Cases|Troubleshooting|Use Cases|How-To: Enable and Use Features|
 |Use Cases|Troubleshooting||&nbsp;|    |Troubleshooting|
 
----
-
 # Reuse Strategy
 
 Content marked for reuse on Github using their tagging system.
