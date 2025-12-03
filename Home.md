@@ -1,5 +1,5 @@
 <picture>
-  <source srcset="attachments/Discord-Logo-White.png" media="(prefers-color-scheme: dark)">
+  <source srcset="./attachments/Discord-Logo-White.png" media="(prefers-color-scheme: dark)">
   <img src="attachments/Discord-Logo-Black.png">
 </picture>
 
