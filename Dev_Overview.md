@@ -4,7 +4,7 @@ This project plan will outline the approach and process to successfully develop 
 ## New Functions
 
 ### Live Call Captioning
-Added accessibility feature that provides real-time closed captioning and call transcription for voice channels.
+A new accessibility feature that provides real-time closed captioning and call transcription for voice channels. Closed captions will be available to users in video or audio calls. Initial rollout will be for English language captions. Feature localization is planned for China, India, and Japan.
 
 ### Server Previewing
 A new feature that lets users visit a server and view channels without having to join first. Server admins can choose which voice and text channels are available to visiting members.
