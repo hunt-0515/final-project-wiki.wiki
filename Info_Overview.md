@@ -11,7 +11,6 @@ The information development team’s scope of project includes the creation and 
 
 All of this content will also need to be translated and localized using outside service providers to support users in China, India, and Japan. Out of scope of the project includes video tutorials, and translation for additional languages beyond those in China, India, and Japan.
 
----
 
 # Audience Analysis
 
