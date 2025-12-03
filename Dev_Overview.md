@@ -16,9 +16,9 @@ This new feature lets users customize the volume level of discord's notification
 A "huddle" feature for temporary voice chats that expire after 10 minutes of inactivity. These side conversations can be open to all server members or invite-only.
 
 
-## Bug Fixes:
-### Fixed Audio Issues:
+## Bug Fixes
+### Fixed Audio Issues
 User is invisibly muted when they launch a game. They cannot unmute themselves and must leave and rejoin the audio channel.
 
-### More Frequent Member Updates:
+### More Frequent Member Updates
 Participants are still shown as being in an audio channel after a user has been inactive for a period of time.
