@@ -3,8 +3,6 @@
 > [!note]
 > To view the project roadmap see the [2026 Q1 feature/bug fix project page](https://github.com/users/hunt-0515/projects/5/views/1).
 
-# Schedule
-
 ## Month 1–2 (January/February ’26)
 - **Milestone:** Server Preview function developed, tested, delivered 
 	- Content development for web announcement, embedded help files, and marketing materials. 
