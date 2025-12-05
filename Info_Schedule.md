@@ -1,7 +1,7 @@
 # Project Roadmap
 
 ## Timeline
-> [!info]
+> [!note]
 > To view the project timeline see the [2026 Q1 feature/bug fix project page](https://github.com/users/hunt-0515/projects/5/views/1).
 
 ## Month 1–2 (January/February ’26)
