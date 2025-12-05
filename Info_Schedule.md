@@ -1,4 +1,8 @@
-# Schedule
+# Project Roadmap
+
+> [!note]
+> To view the project roadmap see the [2026 Q1 feature/bug fix project page](https://github.com/users/hunt-0515/projects/5/views/1).# Schedule
+
 ## Month 1–2 (January/February ’26)
 - **Milestone:** Server Preview function developed, tested, delivered 
 	- Content development for web announcement, embedded help files, and marketing materials. 
@@ -34,7 +38,3 @@
 - Milestone: Final product testing, full documentation integration, stakeholder review, and approval completed.
 - Milestone: All content published across channels (web, app, marketing, PDF documentation, and e-learning).
 - Milestone: Post-deliverable retrospective, localization vendor performance review, and archival of DITA content for future reuse.
-
-# Project Roadmap
-
-To view the project roadmap see the [2026 Q1 feature/bug fix project page](https://github.com/users/hunt-0515/projects/5/views/1).
